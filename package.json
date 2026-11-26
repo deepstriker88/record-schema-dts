@@ -1,0 +1,45 @@
+{
+  "name": "record-schema-dts",
+  "version": "0.1.0",
+  "description": "Generate TypeScript declarations from a checked subset of closed JSON Schema records",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "record-schema-dts": "bin/cli.cjs"
+  },
+  "files": [
+    "src",
+    "bin",
+    "SECURITY.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "type": "module",
+  "exports": {
+    "import": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "require": {
+      "types": "./src/index.d.cts",
+      "default": "./src/index.cjs"
+    }
+  },
+  "types": "./src/index.d.ts",
+  "funding": {
+    "type": "individual",
+    "url": "https://buymeacoffee.com/eztoolgo"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepstriker88/record-schema-dts.git"
+  },
+  "bugs": {
+    "url": "https://github.com/deepstriker88/record-schema-dts/issues"
+  },
+  "homepage": "https://github.com/deepstriker88/record-schema-dts#readme"
+}
